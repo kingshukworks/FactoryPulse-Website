@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FactoryPulse — Daily Production Reporting for Factories (Android APK)</title>
+  <meta
+    name="description"
+    content="Download FactoryPulse v1.6.0 APK for Android. Offline-first daily production tracking, Hot Press sheets, Finishing quality checks, CSV & A4 PDF reports in English, Hindi, and Bengali."
+  />
+  <meta name="theme-color" content="#7B1E2E" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="FactoryPulse home">
+        <img src="assets/icon.png" alt="FactoryPulse app icon" class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-name">FactoryPulse</span>
+          <span class="brand-tag">v1.6.0 · Android</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#features">Features</a>
+        <a href="#languages">Languages</a>
+        <a href="#install">How to Install</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a
+          href="https://github.com/kingshukworks/FactoryPulse"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-ghost hide-sm"
+        >
+          GitHub
+        </a>
+        <a
+          href="downloads/FactoryPulse-v1.6.0.apk"
+          download="FactoryPulse-v1.6.0.apk"
+          class="btn btn-primary btn-sm js-download-apk"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          Download APK
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#workflow">Workflow</a>
+      <a href="#features">Features</a>
+      <a href="#languages">Languages</a>
+      <a href="#install">How to Install</a>
+      <a href="https://github.com/kingshukworks/FactoryPulse" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Native Android App · Version 1.6.0 · Offline-First
+          </div>
+
+          <h1>Daily production reporting built for the factory floor.</h1>
+
+          <p class="hero-subtitle">
+            Track shift targets, lot-by-lot output, Hot Press plywood sheets &amp; chemical consumables,
+            Finishing inspection checks, and live factory efficiency—with automatic sync and zero internet lockouts.
+          </p>
+
+          <div class="download-panel" id="download">
+            <div class="download-primary-row">
+              <a
+                href="downloads/FactoryPulse-v1.6.0.apk"
+                download="FactoryPulse-v1.6.0.apk"
+                class="btn btn-download js-download-apk"
+              >
+                <svg class="icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>
+                  <strong>Download FactoryPulse APK</strong>
+                  <small>v1.6.0 · 14.9 MB · Android 7.0+ (SDK 24)</small>
+                </span>
+              </a>
+
+              <a
+                href="https://github.com/kingshukworks/FactoryPulse/raw/main/FactoryPulse-v1.6.0.apk"
+                class="btn btn-outline-light"
+                download="FactoryPulse-v1.6.0.apk"
+              >
+                GitHub Mirror
+              </a>
+            </div>
+
+            <div class="download-meta">
+              <span><strong>Languages:</strong> English · हिन्दी · বাংলা</span>
+              <span><strong>Roles:</strong> Owner · Admin · Supervisor</span>
+              <span><strong>Exports:</strong> CSV &amp; A4 PDF</span>
+            </div>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-pill">Works offline &amp; auto-syncs</div>
+            <div class="trust-pill">10-digit mobile number login</div>
+            <div class="trust-pill">Hot Press → Finishing → Dispatch</div>
+          </div>
+        </div>
+
+        <!-- Interactive App Screen Showcase -->
+        <div class="hero-preview">
+          <div class="preview-tabs" role="tablist" aria-label="App screen previews">
+            <button type="button" class="preview-tab is-active" role="tab" aria-selected="true" data-screen="dashboard">Dashboard</button>
+            <button type="button" class="preview-tab" role="tab" aria-selected="false" data-screen="hotpress">Hot Press</button>
+            <button type="button" class="preview-tab" role="tab" aria-selected="false" data-screen="finishing">Finishing</button>
+            <button type="button" class="preview-tab" role="tab" aria-selected="false" data-screen="signin">Live Screen</button>
+          </div>
+
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+
+            <!-- Screen 1: Dashboard -->
+            <div class="phone-screen is-active" data-panel="dashboard">
+              <div class="app-status-bar">
+                <span>FactoryPulse</span>
+                <span class="chip-live">Synced</span>
+              </div>
+              <div class="app-body">
+                <div class="app-filter-row">
+                  <span class="app-chip">Today ▾</span>
+                  <span class="app-chip">All departments ▾</span>
+                </div>
+                <div class="app-hero-card">
+                  <div class="app-hero-kicker">ALL DEPARTMENTS · OVERALL EFFICIENCY</div>
+                  <div class="app-hero-num">89 <span>%</span></div>
+                  <div class="app-progress"><span style="width: 89%"></span></div>
+                  <div class="app-hero-foot">Produced 572 · Target 640</div>
+                </div>
+                <div class="app-stat-grid">
+                  <div class="app-stat"><small>Target</small><strong>640</strong></div>
+                  <div class="app-stat"><small>Produced</small><strong>572</strong></div>
+                  <div class="app-stat"><small>Good</small><strong class="text-green">554</strong></div>
+                  <div class="app-stat"><small>Rejections</small><strong class="text-red">18</strong></div>
+                  <div class="app-stat"><small>Downtime</small><strong>35m</strong></div>
+                  <div class="app-stat"><small>Pending</small><strong>68</strong></div>
+                </div>
+                <div class="app-section-label">Department Breakdown</div>
+                <div class="app-dept-row">
+                  <div>
+                    <strong>Hot Press</strong>
+                    <small>Produced 218 / 240 · Rej 6</small>
+                  </div>
+                  <span class="eff-badge good">91%</span>
+                </div>
+                <div class="app-dept-row">
+                  <div>
+                    <strong>Finishing</strong>
+                    <small>Produced 182 / 200 · Rej 8</small>
+                  </div>
+                  <span class="eff-badge good">91%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Screen 2: Hot Press -->
+            <div class="phone-screen" data-panel="hotpress">
+              <div class="app-status-bar">
+                <span>← Back &nbsp; Hot Press</span>
+                <span class="badge-open">In Progress</span>
+              </div>
+              <div class="app-body">
+                <div class="app-lot-card">
+                  <div class="lot-head">
+                    <strong>LOT-2612-1</strong>
+                    <span class="mono">8 × 4 ft · 18 mm</span>
+                  </div>
+                  <p>12 Pcs · Sqft 384 · Good 12 · Rej 0</p>
+                  <p class="muted">Pressure 14 kg · Temp 135°C · In 08:15 · Out 08:28</p>
+                </div>
+                <div class="app-section-label">End-of-Day Production Items</div>
+                <div class="app-lot-card">
+                  <div class="lot-head">
+                    <strong>Sl. No 1 · Marine Ply</strong>
+                    <span class="mono">384 Sqft</span>
+                  </div>
+                  <p>12 Pcs · Glue Line: PF · N.A: OK</p>
+                </div>
+                <div class="app-section-label">Hot Press Production Chart</div>
+                <div class="consumables-mini">
+                  <div><span>Resin Consume</span><strong>18 kg</strong></div>
+                  <div><span>Maida Consume</span><strong>6 kg</strong></div>
+                  <div><span>Fevicol</span><strong>4 kg</strong></div>
+                  <div><span>Hardener</span><strong>1.5 kg</strong></div>
+                  <div><span>Melamine</span><strong>2 kg</strong></div>
+                  <div><span>Liquor Ammonia</span><strong>1 L</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Screen 3: Finishing -->
+            <div class="phone-screen" data-panel="finishing">
+              <div class="app-status-bar">
+                <span>← Back &nbsp; Finishing</span>
+                <span class="badge-open">In Progress</span>
+              </div>
+              <div class="app-body">
+                <div class="app-section-label">Hot Press Stock Available</div>
+                <div class="app-lot-card">
+                  <div class="lot-head">
+                    <strong>Marine Ply</strong>
+                    <span class="eff-badge good">Avail: 84</span>
+                  </div>
+                  <p>18 mm · 8 × 4 ft · Production date: 26 Dec</p>
+                  <span class="text-link">Pull for processing →</span>
+                </div>
+                <div class="app-section-label">Processing Batch #1</div>
+                <div class="app-lot-card">
+                  <div class="lot-head">
+                    <strong>#1 Marine Ply</strong>
+                    <span class="mono">Pulled: 60</span>
+                  </div>
+                  <p><strong>First Check:</strong> Bocket 4 · Thickness 18.0 · Pending 8</p>
+                  <p><strong>Final Check:</strong> Ready 49 · Repairing-B 3</p>
+                </div>
+                <div class="app-final-inv">
+                  <small>FINAL INVENTORY (READY FINISHED GOODS)</small>
+                  <strong>Marine Ply · 18 mm · 8×4 ft · Ready 49</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Screen 4: Real App Screenshot -->
+            <div class="phone-screen phone-screen-img" data-panel="signin">
+              <img
+                src="assets/rork-preview.webp"
+                alt="FactoryPulse actual Android app sign-in and factory onboarding screen"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow Pipeline -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">3-Stage Factory Pipeline</span>
+          <h2>Built around how plywood &amp; panel factories actually run</h2>
+          <p>
+            FactoryPulse connects every shift across three dedicated departments—so supervisors log numbers in seconds and owners see finished stock immediately.
+          </p>
+        </div>
+
+        <div class="pipeline-grid">
+          <article class="step-card">
+            <div class="step-num">01 · HOT PRESS</div>
+            <h3>Press Lots, Items &amp; Consumables</h3>
+            <p>
+              Log each press batch with dimensions (L × W ft), thickness (mm), ply, pressure, temperature, in/out times, and auto-calculated Sqft.
+            </p>
+            <ul>
+              <li>End-of-day production sheet with Glue Line &amp; N.A</li>
+              <li>8-item consumables chart (Resin, Maida, GM, Fevicol, Melamine, Hardener, Liquor Ammonia, Red Oxide)</li>
+              <li>Shift finalize gate ensures items are recorded first</li>
+            </ul>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">02 · FINISHING</div>
+            <h3>Stock Pulls &amp; Quality Checks</h3>
+            <p>
+              Pull available Hot Press pieces directly into Finishing batches with automatic remaining-stock tracking per product, thickness, and date.
+            </p>
+            <ul>
+              <li>First Checking Report: Bocket pcs, thickness, pending process</li>
+              <li>Final Checking Report: Ready for dispatch &amp; Repairing (B)</li>
+              <li>Zero manual stock reconciliation needed</li>
+            </ul>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num">03 · DISPATCH &amp; REPORTS</div>
+            <h3>Final Inventory &amp; Instant Exports</h3>
+            <p>
+              View live Ready Finished Goods totals across all sizes and export complete, multi-section factory reports straight from your phone.
+            </p>
+            <ul>
+              <li>Styled A4 PDF reports with factory branding</li>
+              <li>Full CSV exports covering shifts, lots, items &amp; inventory</li>
+              <li>One-tap Android share to WhatsApp or Email</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="section section-tinted" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Everything Included</span>
+          <h2>Shop-floor simplicity meets manager-grade control</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Offline-First + 4s Live Sync</h3>
+            <p>
+              Log shifts, lots, and inspections even with zero signal on the shop floor. Pending entries queue locally and auto-sync to Supabase when back online.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>10-Digit Mobile Login</h3>
+            <p>
+              Supervisors don't need an email address. Sign in with a 10-digit mobile number and password, and join a factory via its 6-character Factory Code.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🔐</div>
+            <h3>Owner, Admin &amp; Supervisor Roles</h3>
+            <p>
+              Bind supervisors to specific departments, enforce today-only entry logging on the server, lock finalized shifts, and allow only managers to reopen or backdate.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Efficiency &amp; 7-Day Trend Charts</h3>
+            <p>
+              Monitor Target, Produced, Good Output, Rejections, Downtime, and Pending across Today, 7-day, and 30-day windows with department-level breakdowns.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📄</div>
+            <h3>CSV &amp; Branded A4 PDF Export</h3>
+            <p>
+              Export reports directly to device storage or share formatted A4 PDFs and multi-sheet CSVs containing Hot Press charts, Finishing batches, and Final Inventory.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">👥</div>
+            <h3>Owner Team &amp; Password Admin</h3>
+            <p>
+              Owners can create supervisor accounts directly from Settings, assign departments, promote Admins, reset mobile-user passwords, and clear Demo data in one tap.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Language Section -->
+    <section class="section" id="languages">
+      <div class="container lang-box">
+        <div>
+          <span class="section-kicker">Multilingual Interface</span>
+          <h2>Built for every worker in English, हिन्दी &amp; বাংলা</h2>
+          <p>
+            Switch languages instantly in Settings—your choice persists across restarts so every supervisor reads shift targets, rejections, and inspection fields in their preferred language.
+          </p>
+        </div>
+
+        <div class="lang-cards">
+          <div class="lang-card">
+            <span class="lang-badge">EN</span>
+            <strong>English</strong>
+            <small>Daily production reporting · New Production Entry · Overall Efficiency</small>
+          </div>
+          <div class="lang-card">
+            <span class="lang-badge">हिं</span>
+            <strong>हिन्दी (Hindi)</strong>
+            <small>रोज़ाना उत्पादन रिपोर्ट · नई उत्पादन एंट्री · कुल दक्षता</small>
+          </div>
+          <div class="lang-card">
+            <span class="lang-badge">বা</span>
+            <strong>বাংলা (Bengali)</strong>
+            <small>দৈনিক উৎপাদন রিপোর্ট · নতুন উৎপাদন এন্ট্রি · সামগ্রিক দক্ষতা</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Guide + Final Download CTA -->
+    <section class="section section-dark" id="install">
+      <div class="container">
+        <div class="section-head section-head-light">
+          <span class="section-kicker kicker-light">Android APK Installation</span>
+          <h2>Ready to install in under 1 minute</h2>
+          <p>Since FactoryPulse is distributed directly as an Android APK, follow these 3 quick steps on your phone:</p>
+        </div>
+
+        <div class="install-steps">
+          <div class="install-step">
+            <span class="install-num">1</span>
+            <h3>Download the APK</h3>
+            <p>Tap any <strong>Download FactoryPulse APK</strong> button on this page to save <code>FactoryPulse-v1.6.0.apk</code> (14.9 MB).</p>
+          </div>
+          <div class="install-step">
+            <span class="install-num">2</span>
+            <h3>Allow App Installation</h3>
+            <p>Open the downloaded file from your notification bar or Downloads folder. If prompted, tap <strong>Settings → Allow from this source</strong>.</p>
+          </div>
+          <div class="install-step">
+            <span class="install-num">3</span>
+            <h3>Install &amp; Join Your Factory</h3>
+            <p>Tap <strong>Install</strong>, open FactoryPulse, and sign in with your mobile number / email—or register as an <strong>Owner</strong> to get a Factory Code.</p>
+          </div>
+        </div>
+
+        <div class="cta-banner">
+          <div class="cta-banner-info">
+            <img src="assets/icon.png" alt="FactoryPulse icon" />
+            <div>
+              <h3>FactoryPulse for Android</h3>
+              <p>Version 1.6.0 (Build 9) · 14.9 MB · Requires Android 7.0 or higher</p>
+            </div>
+          </div>
+
+          <a
+            href="downloads/FactoryPulse-v1.6.0.apk"
+            download="FactoryPulse-v1.6.0.apk"
+            class="btn btn-download js-download-apk"
+          >
+            <svg class="icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17.5V19a2 2 0 002 2h12a2 2 0 002-2v-1.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>
+              <strong>Download APK (14.9 MB)</strong>
+              <small>FactoryPulse-v1.6.0.apk</small>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>FactoryPulse</strong> · Daily Production Reporting App
+      </div>
+      <div class="footer-links">
+        <a href="downloads/FactoryPulse-v1.6.0.apk" download="FactoryPulse-v1.6.0.apk" class="js-download-apk">Download v1.6.0 APK</a>
+        <a href="https://github.com/kingshukworks/FactoryPulse" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Non-blocking download confirmation toast -->
+  <div class="download-toast" id="downloadToast" role="status" aria-live="polite" hidden>
+    <div class="toast-body">
+      <strong>Downloading FactoryPulse-v1.6.0.apk (14.9 MB)</strong>
+      <p>Once finished, open the file and allow <em>Install unknown apps</em> if Android asks.</p>
+    </div>
+    <button type="button" class="toast-close" id="toastClose" aria-label="Dismiss message">✕</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
